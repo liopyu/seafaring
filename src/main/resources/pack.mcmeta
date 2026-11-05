@@ -2,6 +2,24 @@
   "pack": {
     "description": "seafaring resources",
     "pack_format": 15,
-    "forge:server_data_pack_format": 12
+    "forge:server_data_pack_format": 12,
+    "supported_formats": [
+      15,
+      121
+    ],
+    "min_format": 15,
+    "max_format": 121
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "overlay_26_3",
+        "min_format": [
+          121,
+          0
+        ],
+        "max_format": 121
+      }
+    ]
   }
 }
